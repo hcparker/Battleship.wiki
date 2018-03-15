@@ -4,7 +4,7 @@ Describe the mechanic or rules of the game. For example, what is the result of a
 
 ##  Gameplay Intro 
 ## Goals 
-## user Skills 
+## User Skills 
 ## Game Mechanics 
 ## Items and Powerups 
 ## Progression and challenge 
