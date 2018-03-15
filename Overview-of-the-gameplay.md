@@ -1,6 +1,5 @@
-Overview of the gameplay
 
-# Story 
+# Game Story 
 Story of the game 
 
 #Target Platform 
