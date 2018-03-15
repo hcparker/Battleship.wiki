@@ -9,7 +9,7 @@ The target platform of this game is windows applications. Game supports all wind
 # Visual Style 
 
 
-#Audio Style 
+# Audio Style 
 
 Audio file for different actions 
 
