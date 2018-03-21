@@ -4,7 +4,10 @@ Battleship is a turn based strategy game for two players
 
 
 # Target Platform 
-The target platform of this game is windows applications. Game supports all windows versions above 7. 
+The target platform of this game is windows applications. 
+
+### Supported platforms 
+1. Game supports all windows versions above 7 of all windows versions.
 
 # Visual Style 
 1. Pixels based 
