@@ -1,4 +1,4 @@
-# **--------------------To be complete-------------------------------**
+# **----------To be complete-------------**
 Coding Standard for battleship
 * Coding standard, or coding convention is exceptionally important in a team project as it serves the following purposes:
 * Creating a consistent look to the code, so the other team members can focus on the content, not layout
