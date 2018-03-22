@@ -14,7 +14,7 @@ The target platform of this game is windows applications.
 1. Game supports all windows versions above 7 of all windows versions.
 
 # Visual Style 
-1. Pixels based 
+1. Pixels based bitmap images 
 2. Cartoonized
 
 # Audio Style 
