@@ -1,7 +1,10 @@
 
 # Game Story 
-Battleship is a turn based strategy game for two players. Is is a guessing game , where two players try to guess the location of the ships hidden on the ocean.
+Battleship is a turn-based strategy game for two players. It is a guessing game, where two players try to guess the location of the ships hidden on the ocean.
 The Game predates WorldWar I which was played with paper and pen, was originally released as a board game and later was digited to work on all computer and mobile devices. There are many variations and version of the game which exists today played all over the world.
+
+The majority of the gameplay will be turn by turn first-person shooter, during the gameplay the user will be given control of the battleships, where users have to strategically place them while the user has the overhead view of the board and all its elements. Users take a turn to place their battleships and take another turn to shoot the battleships of each other. The player utilizes modern arms and ammunition to battle the ships.The strategic game will take place in the deep ocean where no other islands exist. 
+
 
 
 # Target Platform 
