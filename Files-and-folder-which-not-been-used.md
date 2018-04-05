@@ -4,6 +4,6 @@ splash.txt and startup.text files not been used
 ## Bundle and Panel 
 bundle and panel folder never been used 
 ## Images folder
-some images that are non related to Battleship game are present in in this folder, which are not been used
+Explosion.png and some images that are non related to Battleship game are present in in this folder, which are not been used
 ## Sound folder 
-sound files like error.wav, swingamestart.ogg, swingamestart.wav are not been used 
+sound files like sink.wav, swingamestart.ogg, swingamestart.wav, lose.wav and winer.wav are not been used 
