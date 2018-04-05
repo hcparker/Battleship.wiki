@@ -55,3 +55,10 @@ This file contains names of all the ships in the game
 Tile knows its location on the grid, if it is a ship and if it has been shot before
 ### TileView
 The values that are visible for a given tile
+## files in Resource folder
+### images 
+images folder has all the images related to battleship game
+### Sound
+this folder has sound files of related to Battleship game
+### Animation
+this folder had script written, which runs when swingame first loaded.
